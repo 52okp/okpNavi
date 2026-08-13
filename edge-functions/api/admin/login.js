@@ -1,2 +1,5 @@
-import {json} from "../../_shared/store.js";import {makeSession,sessionCookie} from "../../_shared/auth.js";
-export async function onRequestPost({request,env}){const {password}=await request.json().catch(()=>({}));if(!env.ADMIN_PASSWORD||!env.SESSION_SECRET)return json({message:"请先配置 ADMIN_PASSWORD 和 SESSION_SECRET"},503);if(password!==env.ADMIN_PASSWORD)return json({message:"密码错误"},401);return json({ok:true},200,{"set-cookie":sessionCookie(await makeSession(env.SESSION_SECRET))})}
+const enc=new TextEncoder();const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");
+async function sign(value,secret){return hex(await crypto.subtle.sign("HMAC",await crypto.subtle.importKey("raw",enc.encode(secret),{name:"HMAC",hash:"SHA-256"},false,["sign"]),enc.encode(value)))}
+async function makeSession(secret){const exp=Date.now()+86400000;return `${exp}.${await sign(`${exp}`,secret)}`}
+const json=(data,status=200,headers={})=>new Response(JSON.stringify(data),{status,headers:{"content-type":"application/json; charset=utf-8","cache-control":"no-store",...headers}});
+export async function onRequestPost({request,env}){const {password}=await request.json().catch(()=>({}));if(!env.ADMIN_PASSWORD||!env.SESSION_SECRET)return json({message:"请先配置 ADMIN_PASSWORD 和 SESSION_SECRET"},503);if(password!==env.ADMIN_PASSWORD)return json({message:"密码错误"},401);const value=await makeSession(env.SESSION_SECRET);return json({ok:true},200,{"set-cookie":`okpnavi_session=${encodeURIComponent(value)}; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=86400`})}

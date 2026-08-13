@@ -1,1 +1,1 @@
-import {json} from "../../_shared/store.js";export function onRequestPost(){return json({ok:true},200,{"set-cookie":"okpnavi_session=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0"})}
+export function onRequestPost(){return new Response(JSON.stringify({ok:true}),{status:200,headers:{"content-type":"application/json; charset=utf-8","cache-control":"no-store","set-cookie":"okpnavi_session=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0"}})}
