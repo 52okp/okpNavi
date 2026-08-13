@@ -1,6 +1,6 @@
 # okpNavi
 
-[![Version](https://img.shields.io/badge/version-v1.0.0-0868f7)](https://github.com/52okp/okpNavi/releases/tag/v1.0.0)
+[![Version](https://img.shields.io/badge/version-v1.0.2-0868f7)](https://github.com/52okp/okpNavi/releases/tag/v1.0.2)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 okpNavi 是一款独立开发、基于 EdgeOne KV 的轻量级网址导航站。
