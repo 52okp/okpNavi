@@ -3,7 +3,7 @@
 [![Version](https://img.shields.io/badge/version-v1.0.0-0868f7)](https://github.com/52okp/okpNavi/releases/tag/v1.0.0)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-从 OneNav 免费版重建的 EdgeOne KV 导航站第一版。
+okpNavi 是一款独立开发、基于 EdgeOne KV 的轻量级网址导航站。
 
 项目仓库：https://github.com/52okp/okpNavi
 
@@ -30,7 +30,7 @@ npm run dev
 2. 构建命令使用 `npm run build`，输出目录使用 `dist`。
 3. 新建 KV 命名空间并绑定到项目，变量名必须填写 `OKP_NAVI_KV`。
 4. 添加加密环境变量：
-   - `ADMIN_PASSWORD`：全新的强密码，不能沿用旧 OneNav 明文密码。
+   - `ADMIN_PASSWORD`：请设置全新的强密码，不要沿用其他系统的密码。
    - `SESSION_SECRET`：至少 32 位随机字符串。
 5. 首次部署后访问 `/admin.html` 登录。KV 为空时管理页会自动载入旧站的公开种子数据，检查后点击“保存到 KV”即可完成初始化。
 
