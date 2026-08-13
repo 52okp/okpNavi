@@ -1,0 +1,2 @@
+import {json} from "../../_shared/store.js";import {makeSession,sessionCookie} from "../../_shared/auth.js";
+export async function onRequestPost({request,env}){const {password}=await request.json().catch(()=>({}));if(!env.ADMIN_PASSWORD||!env.SESSION_SECRET)return json({message:"请先配置 ADMIN_PASSWORD 和 SESSION_SECRET"},503);if(password!==env.ADMIN_PASSWORD)return json({message:"密码错误"},401);return json({ok:true},200,{"set-cookie":sessionCookie(await makeSession(env.SESSION_SECRET))})}

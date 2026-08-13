@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "site": {"title": "okpNavi", "description": "常用站点、创作工具与灵感资源，收拢在一个干净的起点。"},
+  "updatedAt": "2026-08-13T00:00:00.000Z",
+  "categories": [
+    {"id":19,"name":"热门推荐","weight":99},{"id":20,"name":"创作平台","weight":98},{"id":21,"name":"常用工具","weight":97},{"id":23,"name":"高清图库","weight":80}
+  ],
+  "links": [
+    {"id":1,"categoryId":21,"title":"江苏省税务局","url":"https://etax.jiangsu.chinatax.gov.cn","description":"江苏省电子税务局","weight":0},
+    {"id":3,"categoryId":20,"title":"英雄联盟推广站","url":"https://lol.qq.com/author/homepage.html","description":"内容创作与推广平台","weight":0},
+    {"id":4,"categoryId":20,"title":"微信公众号","url":"https://mp.weixin.qq.com/","description":"微信公众平台","weight":0},
+    {"id":5,"categoryId":21,"title":"Bigjpg","url":"https://bigjpg.com/","description":"AI 图片无损放大","weight":0},
+    {"id":6,"categoryId":19,"title":"360导航","url":"https://hao.360.com/","description":"常用网址导航","weight":99},
+    {"id":7,"categoryId":19,"title":"百度","url":"https://www.baidu.com/","description":"百度一下，你就知道","weight":99},
+    {"id":8,"categoryId":20,"title":"饿了么联盟","url":"https://union.ele.me","description":"饿了么推广合作平台","weight":0},
+    {"id":10,"categoryId":20,"title":"聚推客","url":"https://pub.jutuike.com/","description":"内容推广平台","weight":0},
+    {"id":21,"categoryId":20,"title":"百家号创作平台","url":"https://baijiahao.baidu.com/","description":"百家号内容创作中心","weight":0},
+    {"id":22,"categoryId":20,"title":"快手创作者平台","url":"https://cp.kuaishou.com/","description":"快手内容创作服务平台","weight":0},
+    {"id":23,"categoryId":20,"title":"视频号创作平台","url":"https://channels.weixin.qq.com/","description":"微信视频号助手","weight":0},
+    {"id":29,"categoryId":20,"title":"抖音创作者后台","url":"https://creator.douyin.com/","description":"抖音创作者中心","weight":0},
+    {"id":32,"categoryId":19,"title":"IconFont","url":"https://www.iconfont.cn/","description":"国内知名图标搜索及管理平台","weight":0},
+    {"id":33,"categoryId":19,"title":"Freepik","url":"https://www.freepik.com/","description":"PSD、矢量图与图库资源","weight":0},
+    {"id":34,"categoryId":19,"title":"堆友 AI 创作神器","url":"https://d.design/","description":"AI 绘画工具和创作社区","weight":0},
+    {"id":35,"categoryId":19,"title":"字由","url":"https://www.hellofont.cn/","description":"设计师字体管理工具","weight":0},
+    {"id":36,"categoryId":23,"title":"WallHaven","url":"https://wallhaven.cc/","description":"高质量壁纸图库","weight":0},
+    {"id":37,"categoryId":23,"title":"Unsplash","url":"https://unsplash.com/","description":"免费高清照片，可商用","weight":0},
+    {"id":38,"categoryId":23,"title":"PNG 素材库","url":"https://pngimg.com/","description":"透明 PNG 素材资源库","weight":0},
+    {"id":39,"categoryId":23,"title":"全历史","url":"https://www.allhistory.com/","description":"高分辨率艺术作品欣赏","weight":0},
+    {"id":40,"categoryId":23,"title":"SplitShire","url":"https://www.splitshire.com/","description":"免费可商用图片和视频","weight":0},
+    {"id":41,"categoryId":23,"title":"Pexels","url":"https://www.pexels.com/","description":"高品质免费照片和视频","weight":0},
+    {"id":42,"categoryId":23,"title":"微软 Bing 图库","url":"https://cn.bing.com/","description":"每日精美图像与搜索","weight":0},
+    {"id":44,"categoryId":23,"title":"StockSnap","url":"https://stocksnap.io/","description":"免费可商用照片素材库","weight":0},
+    {"id":45,"categoryId":23,"title":"Pixabay","url":"https://pixabay.com/","description":"免费高清图片与视频素材","weight":0},
+    {"id":54,"categoryId":19,"title":"低价机票","url":"https://flights.ctrip.com/","description":"机票查询与预订","weight":0},
+    {"id":55,"categoryId":19,"title":"优质酒店","url":"https://hotels.ctrip.com/","description":"酒店查询与预订","weight":0},
+    {"id":56,"categoryId":20,"title":"爱奇艺创作者平台","url":"https://mp.iqiyi.com/","description":"爱奇艺号创作者中心","weight":0}
+  ]
+}

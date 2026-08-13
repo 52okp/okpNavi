@@ -1,0 +1,5 @@
+{
+  "name": "okpnavi",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist"
+}
